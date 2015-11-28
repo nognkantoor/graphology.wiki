@@ -1,6 +1,6 @@
 # Aim
 
-The purpose of this project is to create/provide tools that can do the grunt work involved in analysing handwriting.
+The purpose of this project is to create/provide Free, Libre Open Source Tools that can do the grunt work involved in analysing handwriting.
 
 ## Project Phases
 
