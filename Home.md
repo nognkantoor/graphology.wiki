@@ -2,7 +2,7 @@
 * Introduction
 * Why This Project
 * Stand Alone Tools
-* Spreadsheets
+* Spreadsheets: https://github.com/nognkantoor/ODF_Templates/tree/HWA
 
 ## Conduct
 
