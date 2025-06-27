@@ -1,6 +1,9 @@
-Introduction
+# Why This Project
+* Stand Alone Tools
+* Spreadsheets
+## Conduct
 
-Code of Conduct
-Vanguard Code of Ethics
+* Code of Conduct
+* Vanguard Code of Ethics
 
-Recommended Study Material
+## Study Material
